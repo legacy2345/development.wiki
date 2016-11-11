@@ -10,4 +10,4 @@ There are a couple of catches.  One is that interstellar travel is not completel
 
 Your trip is spent in a frozen state because it takes centuries.  On arrival in the target stellar system, you and your crew are awakened to participate in the final orbital insertion and site selection.  The bulk of your colonists remain frozen.  The bad news is that the freezing process is imperfect:  some crew members and colonists are bound to suffer deficits after awakening.
 
-Once you reach your final destination, you and our [crew](Characters) need to establish the colony basics, because you have up to one year before your colonists will be unfrozen and take their place.  Oh, and Earth will be sending follow-up colonist ships from time to time.
+Once you reach your final [destination](World), you and our [crew](Characters) need to [establish](Region) the [colony](Colony) basics, because you have up to one year before your colonists will be unfrozen and take their place.  Oh, and Earth will be sending follow-up colonist ships from time to time.
